@@ -1,0 +1,1464 @@
+{
+    "name": "*82 time - Notepad",
+    "control_type": "WindowControl",
+    "automation_id": "",
+    "is_offscreen": false,
+    "gemini_purpose": null,
+    "children": [
+        {
+            "name": "Text editor",
+            "control_type": "DocumentControl",
+            "automation_id": "",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": []
+        },
+        {
+            "name": "",
+            "control_type": "ListControl",
+            "automation_id": "TabListView",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": [
+                {
+                    "name": "countless miles we've walked.endles. Modified.",
+                    "control_type": "TabItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Untitled.txt. Modified.",
+                    "control_type": "TabItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "hhhhhahgcunbolt. Modified.",
+                    "control_type": "TabItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "82 time. Modified.",
+                    "control_type": "TabItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "hello. Modified.",
+                    "control_type": "TabItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "Add New Tab",
+            "control_type": "ButtonControl",
+            "automation_id": "AddButton",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": []
+        },
+        {
+            "name": "File",
+            "control_type": "MenuItemControl",
+            "automation_id": "File",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": [
+                {
+                    "name": "New tab",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "New window",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "New Markdown tab",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Open",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Recent",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "benifit.txt",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "You are 100% on the right track..txt",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Your core idea—attaching semantic m.txt",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "what i was thinking.txt",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "i am giving you a application idea.txt",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "i was thinking when the Gemini mode.txt",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "replica generation.txt",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Here is the Python code using the p.txt",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Document 5.docx",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "TurboScribe Recording (4_12_2026, 9_26_49 PM).txt",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Clear list",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Save",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Save as",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Save all",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Page setup",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Print",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Close tab",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Close window",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Exit",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "Edit",
+            "control_type": "MenuItemControl",
+            "automation_id": "Edit",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": [
+                {
+                    "name": "Undo",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Cut",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Copy",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Paste",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Delete",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Clear formatting",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Define with Bing",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Find",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Find next",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Find previous",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Replace",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Go to",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Select all",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Time/Date",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Font",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "View",
+            "control_type": "MenuItemControl",
+            "automation_id": "View",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": [
+                {
+                    "name": "Zoom",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "Zoom in",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Zoom out",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Restore default zoom",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Status bar",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Word wrap",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Markdown",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "Formatted",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Syntax",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Headings",
+            "control_type": "ButtonControl",
+            "automation_id": "",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": [
+                {
+                    "name": "Title",
+                    "control_type": "ListItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Subtitle",
+                    "control_type": "ListItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Heading",
+                    "control_type": "ListItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Subheading",
+                    "control_type": "ListItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Section",
+                    "control_type": "ListItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Subsection",
+                    "control_type": "ListItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Body",
+                    "control_type": "ListItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "Lists",
+            "control_type": "ButtonControl",
+            "automation_id": "",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": [
+                {
+                    "name": "Bulleted list",
+                    "control_type": "ListItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Numbered list",
+                    "control_type": "ListItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Increase indent",
+                    "control_type": "ButtonControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Decrease indent",
+                    "control_type": "ButtonControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "Bold (Ctrl+B)",
+            "control_type": "ButtonControl",
+            "automation_id": "",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": []
+        },
+        {
+            "name": "Italic (Ctrl+I)",
+            "control_type": "ButtonControl",
+            "automation_id": "",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": []
+        },
+        {
+            "name": "Strikethrough (Ctrl+Shift+X)",
+            "control_type": "ButtonControl",
+            "automation_id": "",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": []
+        },
+        {
+            "name": "Link (Ctrl+K)",
+            "control_type": "ButtonControl",
+            "automation_id": "",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": []
+        },
+        {
+            "name": "More options",
+            "control_type": "ButtonControl",
+            "automation_id": "OverflowButton",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": [
+                {
+                    "name": "Table",
+                    "control_type": "ButtonControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "Insert table",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": [
+                                {
+                                    "name": "",
+                                    "control_type": "GroupControl",
+                                    "automation_id": "Repeater",
+                                    "is_offscreen": false,
+                                    "gemini_purpose": null,
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Insert table",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Edit table",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": [
+                                {
+                                    "name": "Insert",
+                                    "control_type": "MenuItemControl",
+                                    "automation_id": "",
+                                    "is_offscreen": false,
+                                    "gemini_purpose": null,
+                                    "children": [
+                                        {
+                                            "name": "Column left",
+                                            "control_type": "MenuItemControl",
+                                            "automation_id": "",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Column right",
+                                            "control_type": "MenuItemControl",
+                                            "automation_id": "",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Row above",
+                                            "control_type": "MenuItemControl",
+                                            "automation_id": "",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Row below",
+                                            "control_type": "MenuItemControl",
+                                            "automation_id": "",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "Select",
+                                    "control_type": "MenuItemControl",
+                                    "automation_id": "",
+                                    "is_offscreen": false,
+                                    "gemini_purpose": null,
+                                    "children": [
+                                        {
+                                            "name": "Table",
+                                            "control_type": "MenuItemControl",
+                                            "automation_id": "",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Column",
+                                            "control_type": "MenuItemControl",
+                                            "automation_id": "",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Row",
+                                            "control_type": "MenuItemControl",
+                                            "automation_id": "",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "Delete",
+                                    "control_type": "MenuItemControl",
+                                    "automation_id": "",
+                                    "is_offscreen": false,
+                                    "gemini_purpose": null,
+                                    "children": [
+                                        {
+                                            "name": "Table",
+                                            "control_type": "MenuItemControl",
+                                            "automation_id": "",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Column",
+                                            "control_type": "MenuItemControl",
+                                            "automation_id": "",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Row",
+                                            "control_type": "MenuItemControl",
+                                            "automation_id": "",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Clear formatting (Ctrl+Space)",
+                    "control_type": "ButtonControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "Writing tools",
+            "control_type": "ButtonControl",
+            "automation_id": "RewriteDropDownButton",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": [
+                {
+                    "name": "Write",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Rewrite",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Summarize",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Make shorter",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Make longer",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Change tone",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "Formal",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Casual",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Inspirational",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Humor",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Change format",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "Paragraph",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "List",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Business",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Academic",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Marketing",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        },
+                        {
+                            "name": "Poetry",
+                            "control_type": "MenuItemControl",
+                            "automation_id": "",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "What's new",
+            "control_type": "ButtonControl",
+            "automation_id": "FREButton",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": []
+        },
+        {
+            "name": "User avatar",
+            "control_type": "ButtonControl",
+            "automation_id": "AvatarButton",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": []
+        },
+        {
+            "name": "Settings",
+            "control_type": "ButtonControl",
+            "automation_id": "SettingsButton",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": [
+                {
+                    "name": "App theme",
+                    "control_type": "GroupControl",
+                    "automation_id": "Expander",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "App theme",
+                            "control_type": "GroupControl",
+                            "automation_id": "InternalExpander",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": [
+                                {
+                                    "name": "",
+                                    "control_type": "GroupControl",
+                                    "automation_id": "RadioButtonGroup",
+                                    "is_offscreen": false,
+                                    "gemini_purpose": null,
+                                    "children": [
+                                        {
+                                            "name": "",
+                                            "control_type": "GroupControl",
+                                            "automation_id": "InnerRepeater",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": [
+                                                {
+                                                    "name": "Light",
+                                                    "control_type": "RadioButtonControl",
+                                                    "automation_id": "LightButton",
+                                                    "is_offscreen": false,
+                                                    "gemini_purpose": null,
+                                                    "children": []
+                                                },
+                                                {
+                                                    "name": "Dark",
+                                                    "control_type": "RadioButtonControl",
+                                                    "automation_id": "DarkButton",
+                                                    "is_offscreen": false,
+                                                    "gemini_purpose": null,
+                                                    "children": []
+                                                },
+                                                {
+                                                    "name": "Use system setting",
+                                                    "control_type": "RadioButtonControl",
+                                                    "automation_id": "SystemButton",
+                                                    "is_offscreen": false,
+                                                    "gemini_purpose": null,
+                                                    "children": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Font",
+                    "control_type": "GroupControl",
+                    "automation_id": "Expander",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "Font",
+                            "control_type": "GroupControl",
+                            "automation_id": "InternalExpander",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": [
+                                {
+                                    "name": "Family",
+                                    "control_type": "ComboBoxControl",
+                                    "automation_id": "FontFamilyComboBox",
+                                    "is_offscreen": false,
+                                    "gemini_purpose": null,
+                                    "children": [
+                                        {
+                                            "name": "Close",
+                                            "control_type": "ButtonControl",
+                                            "automation_id": "Light Dismiss",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Style",
+                                            "control_type": "ComboBoxControl",
+                                            "automation_id": "FontStyleComboBox",
+                                            "is_offscreen": false,
+                                            "gemini_purpose": null,
+                                            "children": [
+                                                {
+                                                    "name": "Close",
+                                                    "control_type": "ButtonControl",
+                                                    "automation_id": "Light Dismiss",
+                                                    "is_offscreen": false,
+                                                    "gemini_purpose": null,
+                                                    "children": []
+                                                },
+                                                {
+                                                    "name": "Size",
+                                                    "control_type": "ComboBoxControl",
+                                                    "automation_id": "FontSizeComboBox",
+                                                    "is_offscreen": false,
+                                                    "gemini_purpose": null,
+                                                    "children": [
+                                                        {
+                                                            "name": "Close",
+                                                            "control_type": "ButtonControl",
+                                                            "automation_id": "Light Dismiss",
+                                                            "is_offscreen": false,
+                                                            "gemini_purpose": null,
+                                                            "children": []
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Word wrap",
+                    "control_type": "ButtonControl",
+                    "automation_id": "WordWrapSwitch",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Formatting",
+                    "control_type": "GroupControl",
+                    "automation_id": "",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "Formatting",
+                            "control_type": "ButtonControl",
+                            "automation_id": "FeatureEnabledSwitch",
+                            "is_offscreen": false,
+                            "gemini_purpose": null,
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Opening files",
+                    "control_type": "ComboBoxControl",
+                    "automation_id": "OpenFileComboBox",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "When Notepad starts",
+                    "control_type": "GroupControl",
+                    "automation_id": "Expander",
+                    "is_offscreen": true,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "When Notepad starts",
+                            "control_type": "GroupControl",
+                            "automation_id": "InternalExpander",
+                            "is_offscreen": true,
+                            "gemini_purpose": null,
+                            "children": [
+                                {
+                                    "name": "",
+                                    "control_type": "GroupControl",
+                                    "automation_id": "RadioButtonGroup",
+                                    "is_offscreen": true,
+                                    "gemini_purpose": null,
+                                    "children": [
+                                        {
+                                            "name": "",
+                                            "control_type": "GroupControl",
+                                            "automation_id": "InnerRepeater",
+                                            "is_offscreen": true,
+                                            "gemini_purpose": null,
+                                            "children": [
+                                                {
+                                                    "name": "Continue previous session",
+                                                    "control_type": "RadioButtonControl",
+                                                    "automation_id": "TurnOnButton",
+                                                    "is_offscreen": true,
+                                                    "gemini_purpose": null,
+                                                    "children": []
+                                                },
+                                                {
+                                                    "name": "Start new session and discard unsaved changes",
+                                                    "control_type": "RadioButtonControl",
+                                                    "automation_id": "TurnOffButton",
+                                                    "is_offscreen": true,
+                                                    "gemini_purpose": null,
+                                                    "children": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Recent Files",
+                    "control_type": "GroupControl",
+                    "automation_id": "",
+                    "is_offscreen": true,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "Recent Files",
+                            "control_type": "ButtonControl",
+                            "automation_id": "RecentFilesSwitch",
+                            "is_offscreen": true,
+                            "gemini_purpose": null,
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Spell check",
+                    "control_type": "GroupControl",
+                    "automation_id": "Expander",
+                    "is_offscreen": true,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "Spell check",
+                            "control_type": "GroupControl",
+                            "automation_id": "InternalExpander",
+                            "is_offscreen": true,
+                            "gemini_purpose": null,
+                            "children": [
+                                {
+                                    "name": "Spell check",
+                                    "control_type": "ButtonControl",
+                                    "automation_id": "SpellCheckSwitch",
+                                    "is_offscreen": false,
+                                    "gemini_purpose": null,
+                                    "children": []
+                                },
+                                {
+                                    "name": ".txt file spell check",
+                                    "control_type": "ButtonControl",
+                                    "automation_id": "",
+                                    "is_offscreen": true,
+                                    "gemini_purpose": null,
+                                    "children": []
+                                },
+                                {
+                                    "name": ".md file spell check",
+                                    "control_type": "ButtonControl",
+                                    "automation_id": "",
+                                    "is_offscreen": true,
+                                    "gemini_purpose": null,
+                                    "children": []
+                                },
+                                {
+                                    "name": ".srt / .ass file spell check",
+                                    "control_type": "ButtonControl",
+                                    "automation_id": "",
+                                    "is_offscreen": true,
+                                    "gemini_purpose": null,
+                                    "children": []
+                                },
+                                {
+                                    "name": ".lrc file spell check",
+                                    "control_type": "ButtonControl",
+                                    "automation_id": "",
+                                    "is_offscreen": true,
+                                    "gemini_purpose": null,
+                                    "children": []
+                                },
+                                {
+                                    "name": ".lic file spell check",
+                                    "control_type": "ButtonControl",
+                                    "automation_id": "",
+                                    "is_offscreen": true,
+                                    "gemini_purpose": null,
+                                    "children": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Autocorrect",
+                    "control_type": "ButtonControl",
+                    "automation_id": "",
+                    "is_offscreen": true,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Writing tools",
+                    "control_type": "GroupControl",
+                    "automation_id": "",
+                    "is_offscreen": true,
+                    "gemini_purpose": null,
+                    "children": [
+                        {
+                            "name": "Writing tools",
+                            "control_type": "ButtonControl",
+                            "automation_id": "CowriterSwitch",
+                            "is_offscreen": true,
+                            "gemini_purpose": null,
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Microsoft Software License Terms",
+                    "control_type": "HyperlinkControl",
+                    "automation_id": "",
+                    "is_offscreen": true,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Microsoft Services Agreement",
+                    "control_type": "HyperlinkControl",
+                    "automation_id": "",
+                    "is_offscreen": true,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Microsoft Privacy Statement",
+                    "control_type": "HyperlinkControl",
+                    "automation_id": "",
+                    "is_offscreen": true,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Third-Party Software Acknowledgments",
+                    "control_type": "HyperlinkControl",
+                    "automation_id": "",
+                    "is_offscreen": true,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Send feedback",
+                    "control_type": "ButtonControl",
+                    "automation_id": "",
+                    "is_offscreen": true,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Help",
+                    "control_type": "ButtonControl",
+                    "automation_id": "",
+                    "is_offscreen": true,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Vertical Small Decrease",
+                    "control_type": "ButtonControl",
+                    "automation_id": "VerticalSmallDecrease",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Vertical Large Decrease",
+                    "control_type": "ButtonControl",
+                    "automation_id": "VerticalLargeDecrease",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Vertical Large Increase",
+                    "control_type": "ButtonControl",
+                    "automation_id": "VerticalLargeIncrease",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Vertical Small Increase",
+                    "control_type": "ButtonControl",
+                    "automation_id": "VerticalSmallIncrease",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Back",
+                    "control_type": "ButtonControl",
+                    "automation_id": "Button",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "Formatted",
+            "control_type": "ButtonControl",
+            "automation_id": "ContentButton",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": []
+        },
+        {
+            "name": "System",
+            "control_type": "MenuItemControl",
+            "automation_id": "",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": [
+                {
+                    "name": "Restore",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "61728",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Move",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "61456",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Size",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "61440",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Minimize",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "61472",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Maximize",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "61488",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                },
+                {
+                    "name": "Close",
+                    "control_type": "MenuItemControl",
+                    "automation_id": "61536",
+                    "is_offscreen": false,
+                    "gemini_purpose": null,
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "Minimize",
+            "control_type": "ButtonControl",
+            "automation_id": "",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": []
+        },
+        {
+            "name": "Maximize",
+            "control_type": "ButtonControl",
+            "automation_id": "",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": []
+        },
+        {
+            "name": "Close",
+            "control_type": "ButtonControl",
+            "automation_id": "",
+            "is_offscreen": false,
+            "gemini_purpose": null,
+            "children": []
+        }
+    ]
+}

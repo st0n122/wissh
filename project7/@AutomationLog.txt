@@ -1,0 +1,1 @@
+2026-06-06 22:56:34.695 agent.py[731] <module> -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
